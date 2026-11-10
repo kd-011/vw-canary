@@ -5,12 +5,37 @@
   "type": "module",
   "license": "MIT",
   "author": "kd-011",
-  "repository": { "type": "git", "url": "git+https://github.com/kd-011/vw-canary.git" },
-  "bugs": { "url": "https://github.com/kd-011/vw-canary/issues" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kd-011/vw-canary.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kd-011/vw-canary/issues"
+  },
   "homepage": "https://github.com/kd-011/vw-canary#readme",
-  "keywords": ["vaultwarden", "bitwarden", "self-hosted", "compatibility", "docker", "ci"],
-  "bin": { "vw-canary": "bin/vw-canary.mjs" },
-  "files": ["bin", "src", "docs", "LICENSE", "README.md", "CHANGELOG.md"],
-  "engines": { "node": ">=22" },
-  "scripts": { "test": "node --test" }
+  "keywords": [
+    "vaultwarden",
+    "bitwarden",
+    "self-hosted",
+    "compatibility",
+    "docker",
+    "ci"
+  ],
+  "bin": {
+    "vw-canary": "bin/vw-canary.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
 }
